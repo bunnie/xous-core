@@ -198,6 +198,7 @@ pub fn lfsr_next_u32(state: u32) -> u32 {
     (state << 1) + bit
 }
 
+#[allow(dead_code)]
 pub fn clockset_wrapper(freq: u32) -> u32 {
     // reset the baud rate on the console UART
     let perclk = unsafe {

@@ -96,7 +96,7 @@ impl<'a> Bao1xUsb<'a> {
         #[cfg(feature = "board-dabao")]
         let product = "Dabao";
         #[cfg(feature = "board-dabao")]
-        let pid = 0x6197;
+        let pid = 0x6667;
         let device = UsbDeviceBuilder::new(&usb_alloc, UsbVidPid(0x1d50, pid))
             .manufacturer("Baochip")
             .product(product)
