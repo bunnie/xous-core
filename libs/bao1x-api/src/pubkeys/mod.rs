@@ -49,7 +49,7 @@ pub const PUBKEY_HEADER: [Pubkey; 4] = [bao1::PUBKEY, bao2::PUBKEY, beta::PUBKEY
 /// `function_codes`: a `&'static [u32]` that contains the allowable function codes for the image. The
 /// function codes are a domain separator that prevent an image meant for one stage of boot being used for
 /// another.
-#[derive(Copy, Clone)]
+#[derive(Copy, Clone, Debug)]
 pub struct SecurityConfiguration {
     pub image_ptr: *const u32,
     pub pubkey_ptr: *const u32,
